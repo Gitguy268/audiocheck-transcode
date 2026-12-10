@@ -1,0 +1,7 @@
+{
+ "onnx_bytes": 13567350,
+ "opset": 17,
+ "parity_max_abs_diff": 3.7670135498046875e-05,
+ "parity": "rtol=1e-3 atol=1e-4 passed",
+ "ort_cpu_ms_batch8_p50": 25.88
+}

@@ -1,0 +1,19 @@
+# audio, patches, checkpoints and exports: published on Hugging Face, never in git
+raw/
+data/
+data-smoke/
+runs/
+logs/
+tmp/
+artifacts/*
+!artifacts/metrics.json
+!artifacts/labels.json
+!artifacts/export.json
+!artifacts/unseen_encoders.json
+.cache/
+.venv/
+__pycache__/
+._*
+.DS_Store
+hf/**
+!hf/README.md

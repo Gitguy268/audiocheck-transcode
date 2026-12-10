@@ -1,0 +1,38 @@
+{
+ "classes": [
+  "lossless",
+  "mp3_128",
+  "mp3_320",
+  "aac_128",
+  "aac_256",
+  "opus_96",
+  "opus_160",
+  "upsampled"
+ ],
+ "binary": [
+  "lossless",
+  "transcoded_or_upsampled"
+ ],
+ "threshold": 0.565,
+ "threshold_note": "compare with the mean p over up to 8 loud chunks of a file (classifyTranscode); chosen on validation chunks for <=2% false positives",
+ "input": {
+  "shape": [
+   1,
+   512,
+   32
+  ],
+  "fft": 8192,
+  "hop": 4096,
+  "pool": 8,
+  "db_range": [
+   -130.0,
+   -20.0
+  ],
+  "rates": [
+   44100,
+   48000
+  ],
+  "chunk_samples": 135168,
+  "value": "uint8 patch / 255"
+ }
+}

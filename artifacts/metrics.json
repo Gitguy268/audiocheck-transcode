@@ -1,0 +1,423 @@
+{
+ "checkpoint_step": 11000,
+ "test_tracks": 64,
+ "test_chunks": 15600,
+ "at_chosen_thresholds": {
+  "chunk_threshold": 0.565,
+  "chunk": {
+   "codec_accuracy": 0.8703,
+   "binary_accuracy": 0.928,
+   "binary_accuracy_cutoff_21k": 0.8015,
+   "recall_per_class": {
+    "lossless": {
+     "model": null,
+     "cutoff_21k": null,
+     "codec_top1": 0.8087
+    },
+    "mp3_128": {
+     "model": 0.9985,
+     "cutoff_21k": 0.9108,
+     "codec_top1": 0.9087
+    },
+    "mp3_320": {
+     "model": 0.9985,
+     "cutoff_21k": 0.9113,
+     "codec_top1": 0.9585
+    },
+    "aac_128": {
+     "model": 0.9646,
+     "cutoff_21k": 0.8138,
+     "codec_top1": 0.8841
+    },
+    "aac_256": {
+     "model": 0.5051,
+     "cutoff_21k": 0.0164,
+     "codec_top1": 0.6662
+    },
+    "opus_96": {
+     "model": 1.0,
+     "cutoff_21k": 0.94,
+     "codec_top1": 0.8672
+    },
+    "opus_160": {
+     "model": 1.0,
+     "cutoff_21k": 0.9262,
+     "codec_top1": 0.8687
+    },
+    "upsampled": {
+     "model": 0.999,
+     "cutoff_21k": 0.9149,
+     "codec_top1": 1.0
+    }
+   },
+   "by_rate": {
+    "44100": {
+     "codec_accuracy": 0.859,
+     "binary_accuracy": 0.9035,
+     "lossless_fp": 0.0422
+    },
+    "48000": {
+     "codec_accuracy": 0.8886,
+     "binary_accuracy": 0.968,
+     "lossless_fp": 0.0404
+    }
+   },
+   "false_positive_rate": {
+    "all lossless": {
+     "model": 0.0415,
+     "cutoff_21k": 0.0215,
+     "cutoff_19k5": 0.019,
+     "chunks": 1950
+    },
+    "real-music lossless (pre-filtered by the heuristic)": {
+     "model": 0.0481,
+     "cutoff_21k": 0.0249,
+     "cutoff_19k5": 0.0219,
+     "chunks": 1644
+    },
+    "acoustic/ambient real lossless": {
+     "model": 0.0264,
+     "cutoff_21k": 0.011,
+     "cutoff_19k5": 0.011,
+     "chunks": 909
+    },
+    "trusted studio lossless (Musopen, GuitarSet)": {
+     "model": 0.0074,
+     "cutoff_21k": 0.0147,
+     "cutoff_19k5": 0.0147,
+     "chunks": 136
+    },
+    "synthetic gentle-rolloff lossless": {
+     "model": 0.0198,
+     "cutoff_21k": 0.0,
+     "cutoff_19k5": 0.0,
+     "chunks": 101
+    }
+   }
+  },
+  "confusion_matrix": {
+   "labels": [
+    "lossless",
+    "mp3_128",
+    "mp3_320",
+    "aac_128",
+    "aac_256",
+    "opus_96",
+    "opus_160",
+    "upsampled"
+   ],
+   "rows_true_cols_pred": [
+    [
+     1577,
+     14,
+     17,
+     3,
+     332,
+     0,
+     0,
+     7
+    ],
+    [
+     4,
+     1772,
+     161,
+     0,
+     0,
+     9,
+     3,
+     1
+    ],
+    [
+     3,
+     54,
+     1869,
+     0,
+     1,
+     10,
+     10,
+     3
+    ],
+    [
+     7,
+     13,
+     20,
+     1724,
+     158,
+     9,
+     14,
+     5
+    ],
+    [
+     613,
+     7,
+     18,
+     7,
+     1299,
+     1,
+     0,
+     5
+    ],
+    [
+     0,
+     3,
+     1,
+     0,
+     0,
+     1691,
+     255,
+     0
+    ],
+    [
+     0,
+     3,
+     9,
+     0,
+     0,
+     243,
+     1694,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1950
+    ]
+   ]
+  },
+  "file": {
+   "threshold": 0.565,
+   "files": 512,
+   "lossless_files": 64,
+   "codec_accuracy": 0.8887,
+   "binary_accuracy": 0.9277,
+   "lossless_fp": 0.0156,
+   "acoustic_ambient_lossless_fp": 0.0,
+   "acoustic_ambient_lossless_files": 28,
+   "synthetic_rolloff_fp": 0.0,
+   "transcode_recall": 0.9196,
+   "recall_per_class": {
+    "mp3_128": 1.0,
+    "mp3_320": 1.0,
+    "aac_128": 0.9375,
+    "aac_256": 0.5,
+    "opus_96": 1.0,
+    "opus_160": 1.0,
+    "upsampled": 1.0
+   }
+  }
+ },
+ "at_0.5": {
+  "chunk_threshold": 0.5,
+  "chunk": {
+   "codec_accuracy": 0.8703,
+   "binary_accuracy": 0.9285,
+   "binary_accuracy_cutoff_21k": 0.8015,
+   "recall_per_class": {
+    "lossless": {
+     "model": null,
+     "cutoff_21k": null,
+     "codec_top1": 0.8087
+    },
+    "mp3_128": {
+     "model": 0.999,
+     "cutoff_21k": 0.9108,
+     "codec_top1": 0.9087
+    },
+    "mp3_320": {
+     "model": 0.9985,
+     "cutoff_21k": 0.9113,
+     "codec_top1": 0.9585
+    },
+    "aac_128": {
+     "model": 0.9667,
+     "cutoff_21k": 0.8138,
+     "codec_top1": 0.8841
+    },
+    "aac_256": {
+     "model": 0.5159,
+     "cutoff_21k": 0.0164,
+     "codec_top1": 0.6662
+    },
+    "opus_96": {
+     "model": 1.0,
+     "cutoff_21k": 0.94,
+     "codec_top1": 0.8672
+    },
+    "opus_160": {
+     "model": 1.0,
+     "cutoff_21k": 0.9262,
+     "codec_top1": 0.8687
+    },
+    "upsampled": {
+     "model": 0.999,
+     "cutoff_21k": 0.9149,
+     "codec_top1": 1.0
+    }
+   },
+   "by_rate": {
+    "44100": {
+     "codec_accuracy": 0.859,
+     "binary_accuracy": 0.9039,
+     "lossless_fp": 0.0579
+    },
+    "48000": {
+     "codec_accuracy": 0.8886,
+     "binary_accuracy": 0.9685,
+     "lossless_fp": 0.0404
+    }
+   },
+   "false_positive_rate": {
+    "all lossless": {
+     "model": 0.0513,
+     "cutoff_21k": 0.0215,
+     "cutoff_19k5": 0.019,
+     "chunks": 1950
+    },
+    "real-music lossless (pre-filtered by the heuristic)": {
+     "model": 0.0596,
+     "cutoff_21k": 0.0249,
+     "cutoff_19k5": 0.0219,
+     "chunks": 1644
+    },
+    "acoustic/ambient real lossless": {
+     "model": 0.0363,
+     "cutoff_21k": 0.011,
+     "cutoff_19k5": 0.011,
+     "chunks": 909
+    },
+    "trusted studio lossless (Musopen, GuitarSet)": {
+     "model": 0.0074,
+     "cutoff_21k": 0.0147,
+     "cutoff_19k5": 0.0147,
+     "chunks": 136
+    },
+    "synthetic gentle-rolloff lossless": {
+     "model": 0.0198,
+     "cutoff_21k": 0.0,
+     "cutoff_19k5": 0.0,
+     "chunks": 101
+    }
+   }
+  },
+  "confusion_matrix": {
+   "labels": [
+    "lossless",
+    "mp3_128",
+    "mp3_320",
+    "aac_128",
+    "aac_256",
+    "opus_96",
+    "opus_160",
+    "upsampled"
+   ],
+   "rows_true_cols_pred": [
+    [
+     1577,
+     14,
+     17,
+     3,
+     332,
+     0,
+     0,
+     7
+    ],
+    [
+     4,
+     1772,
+     161,
+     0,
+     0,
+     9,
+     3,
+     1
+    ],
+    [
+     3,
+     54,
+     1869,
+     0,
+     1,
+     10,
+     10,
+     3
+    ],
+    [
+     7,
+     13,
+     20,
+     1724,
+     158,
+     9,
+     14,
+     5
+    ],
+    [
+     613,
+     7,
+     18,
+     7,
+     1299,
+     1,
+     0,
+     5
+    ],
+    [
+     0,
+     3,
+     1,
+     0,
+     0,
+     1691,
+     255,
+     0
+    ],
+    [
+     0,
+     3,
+     9,
+     0,
+     0,
+     243,
+     1694,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1950
+    ]
+   ]
+  },
+  "file": {
+   "threshold": 0.5,
+   "files": 512,
+   "lossless_files": 64,
+   "codec_accuracy": 0.8887,
+   "binary_accuracy": 0.9297,
+   "lossless_fp": 0.0312,
+   "acoustic_ambient_lossless_fp": 0.0357,
+   "acoustic_ambient_lossless_files": 28,
+   "synthetic_rolloff_fp": 0.0,
+   "transcode_recall": 0.9241,
+   "recall_per_class": {
+    "mp3_128": 1.0,
+    "mp3_320": 1.0,
+    "aac_128": 0.9531,
+    "aac_256": 0.5156,
+    "opus_96": 1.0,
+    "opus_160": 1.0,
+    "upsampled": 1.0
+   }
+  }
+ }
+}

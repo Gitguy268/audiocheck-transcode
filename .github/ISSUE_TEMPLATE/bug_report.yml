@@ -1,0 +1,27 @@
+name: Wrong verdict
+description: A real lossless file called lossy, or a transcode the model let through
+labels: [bug]
+body:
+  - type: textarea
+    id: file
+    attributes:
+      label: The file
+      description: Format, sample rate, bit depth, genre, and where it came from (a store, a CD rip and which ripper, your own recording). Don't attach music you don't own the rights to.
+    validations:
+      required: true
+  - type: input
+    id: got
+    attributes:
+      label: What the model said
+      description: pLossy and the codec it picked, e.g. 0.91, mp3_320
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: What it should say, and how you know
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Where you ran it (audiocheck, onnxruntime in Python, something else).

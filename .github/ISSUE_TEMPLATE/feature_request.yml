@@ -1,0 +1,11 @@
+name: Idea
+description: A codec, bitrate, sample rate or integration the model should cover
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What and why
+      description: Real examples help most.
+    validations:
+      required: true

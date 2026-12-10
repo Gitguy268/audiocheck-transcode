@@ -1,0 +1,21 @@
+audiocheck-transcode
+Copyright 2026 Lucas Van De Weerd
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Base model
+  The backbone is timm's convnext_atto (Ross Wightman, https://github.com/huggingface/pytorch-image-models,
+  Apache License 2.0), started from its ImageNet-1k weights with the first layer summed to one channel.
+
+Method
+  The spectrogram follows audiocheck (https://github.com/Gitguy268/audiocheck, MIT). features.find_cutoff
+  is a port of audiocheck's findCutoff, whose idea comes from fakeflac by Maurits van der Schee (MIT).
+
+Training data
+  No audio is in this repository or in the model. fetch_sources.py downloads it:
+  - archive.org uploads under CC0, CC BY or CC BY-SA, and Musopen recordings marked public domain.
+    Every item, creator and licence is listed in ATTRIBUTION.md.
+  - GuitarSet, Xi, Bittner, Pauwels, Ye and Bello (ISMIR 2018), https://zenodo.org/records/3371780,
+    CC BY 4.0.
+  - Generated signals (build_dataset.py), Apache License 2.0.
+  Lossy versions were made with FFmpeg's libmp3lame, aac and libopus encoders.
